@@ -1,0 +1,42 @@
+:root {
+  --ink: #173630;
+  --muted: #48635e;
+  --teal: #00665c;
+  --line: #cdded8;
+  --wash: #edf6f1;
+  --paper: #fffefa;
+  --radius: .65rem;
+  --gutter: clamp(1rem, 4vw, 3.25rem);
+  --space: clamp(1.6rem, 3.4vw, 2.75rem);
+  --serif: Georgia, 'Times New Roman', serif;
+  font: 16px/1.58 system-ui, sans-serif;
+  color: var(--ink);
+  background: #f0f4f1;
+  -webkit-text-size-adjust: 100%;
+}
+* { box-sizing: border-box }
+body, p { margin: 0 }
+main { max-width: 1200px; margin: auto; background: var(--paper); min-height: 100vh }
+header, section { padding: var(--space) var(--gutter) }
+header { display: flex; align-items: center; gap: .8rem; flex-wrap: wrap; color: var(--muted) }
+header b { font: bold 1.45rem var(--serif); color: var(--teal); letter-spacing: -.025em }
+.hero { background: var(--wash) }
+.hero p { max-width: 78ch; font-size: 1.04rem }
+h1,h2,h3 { font: normal clamp(2.15rem,4vw,3rem)/1.14 var(--serif); letter-spacing: -.028em; margin: 0 0 .85rem; text-wrap: balance }
+h2 { font-size: clamp(1.7rem,2.7vw,2.1rem); line-height: 1.2 }
+h3 { font-size: clamp(1.35rem,2vw,1.55rem); line-height: 1.24 }
+h4 { font-size: 1rem; line-height: 1.4; font-weight: 650; letter-spacing: -.012em }
+small { display: block; font-size: .73rem; line-height: 1.45; color: var(--teal); font-weight: 700; text-transform: uppercase; letter-spacing: .075em; margin-bottom: .35rem }
+a { color: var(--teal); font-weight: 600; cursor: pointer; text-underline-offset: .2em }
+a { font-size: .89rem; text-decoration-thickness: 1px }
+a:hover { text-decoration-thickness: 2px }
+button,select { font: inherit; line-height: 1.35; background: var(--paper); color: inherit; border: 1px solid #849f96; border-radius: .48rem; padding: .6rem .8rem; min-height: 44px; cursor: pointer }
+button { flex: 1 1 auto; font-weight: 600 }
+button:hover,select:hover { background: var(--wash); border-color: var(--teal) }
+button[aria-pressed=true] { color: white; background: var(--teal); border-color: var(--teal) }
+:focus-visible { outline: 3px solid #b95414; outline-offset: 3px }
+select { width: 100%; font-size: 1rem }
+article { padding: 1.4rem 6%; overflow-wrap: anywhere; font-size: .96rem }
+@media(max-width: 780px) {
+  article { padding: 1.3rem 0 }
+}

@@ -1,0 +1,163 @@
+{
+  "studies": {
+    "gu": {
+      "pageGuide": {
+        "9": {
+          "where": "Discussion · p. 9",
+          "note": "The closing paragraphs connect the river catches and tank growth to resistance after establishment."
+        },
+        "3": {
+          "where": "Introduction and Figure 1",
+          "note": "The last paragraph before Methods defines the question about established tilapia. Figure 1 maps the five sites.",
+          "targets": {
+            "claim": "Introduction, final paragraph",
+            "approach": "Introduction, final paragraph",
+            "design": "Experiment 1, first paragraph and Figure 1",
+            "setting": "Experiment 1, first paragraph and Figure 1"
+          }
+        },
+        "4": {
+          "where": "Methods, Experiments 1 and 2",
+          "note": "The first equation defines catch share. Under Experiment 2, find the four native carp, the tank treatments and the growth formula.",
+          "targets": {
+            "organisms": "Experiment 2, tank setup and species list",
+            "setting": "Experiment 2, tank setup and species list",
+            "design": "Experiment 2, tank setup and species list",
+            "measures": "Catch share and relative growth equations"
+          }
+        },
+        "5": {
+          "where": "Figure 2 and Results, Experiment 1",
+          "note": "Compare the weights of all fish and tilapia in the catches at the five sites."
+        },
+        "6": {
+          "where": "Figure 3 and Results",
+          "note": "Figure 3 shows catch share by site. The paragraphs below report the survey regressions and, under Experiment 2, the five growth means."
+        },
+        "7": {
+          "where": "Figures 4 and 5",
+          "note": "Figure 4 shows catch share across 16 surveys. Figure 5 uses the same surveys and plots tilapia weight alone."
+        },
+        "8": {
+          "where": "Figure 6",
+          "note": "Figure 6 plots growth across five richness levels. In the discussion below, look for the paragraph on community structure and resource use."
+        }
+      }
+    },
+    "fernandes": {
+      "pageGuide": {
+        "1": {
+          "where": "Abstract · p. 202",
+          "note": "The opening English abstract names the grass Urochloa arrecta and the native aquatic plants measured in streams."
+        },
+        "2": {
+          "where": "Introduction and Methods · p. 203",
+          "note": "Find the prediction immediately before Methods. The sampling paragraphs describe the eight paired streams, plant identification and drying.",
+          "targets": {
+            "claim": "Introduction, final prediction · p. 203",
+            "design": "Methods, stream selection · p. 203",
+            "setting": "Methods, stream selection · p. 203",
+            "measures": "Methods, plant sampling · p. 203"
+          }
+        },
+        "3": {
+          "where": "Figure 1 · p. 204",
+          "note": "The numbered locations on the Paraná map identify the eight sampled streams."
+        },
+        "4": {
+          "where": "Methods and Results · p. 205",
+          "note": "Methods at top left defines relative abundance. Table 1 lists plant types. The Shannon paragraph continues at top right, followed by richness and dry mass tests.",
+          "targets": {
+            "measures": "Methods, Shannon calculation · p. 205",
+            "result": "Results, richness and biomass · p. 205"
+          }
+        },
+        "5": {
+          "where": "Figure 3 · p. 206",
+          "note": "Panel A compares native plant types. Panel B compares native dry mass. Both contrast patches with and without grass dominance."
+        },
+        "6": {
+          "where": "Discussion, concluding paragraph · p. 207",
+          "note": "Find the paragraph beginning “In conclusion”. The authors consider both the grass displacing native plants and native communities resisting invasion."
+        }
+      },
+      "alternatives": [
+        {
+          "label": "Resistance",
+          "path": "Fewer native types at the start → Grass may dominate more easily"
+        },
+        {
+          "label": "Invasion impact",
+          "path": "Grass becomes dominant → Native plants may be displaced"
+        }
+      ],
+      "caveat": "The observations stay the same. Without measurements before invasion, these pairs cannot establish which process came first."
+    },
+    "capers": {
+      "pageGuide": {
+        "1": {
+          "where": "Abstract · p. 3135",
+          "note": "Find the sample of 103 Connecticut lakes and the counts of 87 native and eight invasive aquatic plant species."
+        },
+        "2": {
+          "where": "Introduction, research questions · p. 3136",
+          "note": "Just before Methods, the authors move from two-metre plots within lakes to entire lakes and counties."
+        },
+        "3": {
+          "where": "Analysis and Results · p. 3137",
+          "note": "Analysis describes the separate density test. Under Results, the within-lake correlations were negative in 16 lakes, positive in seven and inconclusive in 37 of 60.",
+          "targets": {
+            "result": "Results, native–invasive correlation across spatial scales · p. 3137",
+            "approach": "Analysis, correlations and logistic regression · p. 3137",
+            "measures": "Analysis, correlations and logistic regression · p. 3137",
+            "design": "Analysis, correlations and logistic regression · p. 3137"
+          }
+        },
+        "4": {
+          "where": "Results below Figure 1 · p. 3138",
+          "note": "The text compares correlations for all plots and invaded plots, then moves to lake and county totals."
+        },
+        "5": {
+          "where": "Figure 2 and lake area analysis · p. 3139",
+          "note": "A compares 1,654 invaded plots, C compares 63 invaded lakes and D compares eight counties. The caption reports p = 0.40, 0.96 and 0.20 respectively."
+        },
+        "6": {
+          "where": "Table 1 and Discussion · p. 3140",
+          "note": "Part A tests native presence and part B tests native density for each invader. The opening Discussion paragraph separates the density result from the species-count prediction.",
+          "targets": {
+            "result": "Table 1B, density of native plants · p. 3140",
+            "scope": "Discussion, opening paragraph · p. 3140"
+          }
+        },
+        "7": {
+          "where": "Figure 3 and Discussion · p. 3141",
+          "note": "The curves decline significantly in B, C and E. Panels A, D and F show no significant decrease. Below the figure, the authors discuss area and habitat variation."
+        },
+        "8": {
+          "where": "Figure 4 and discussion · p. 3142",
+          "note": "Compare the slopes for lakes with and without invasive plants. Below Figure 4 the authors discuss density and competitive exclusion."
+        }
+      }
+    }
+  },
+  "groups": [
+    "Dominated",
+    "Non-dominated"
+  ],
+  "patches": {
+    "dominated": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
+    "range": [
+      3,
+      5
+    ]
+  }
+}

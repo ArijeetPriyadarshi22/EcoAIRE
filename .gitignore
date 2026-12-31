@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.DS_Store
+*.pdf
+*.xlsx
+.env*
+__pycache__/
+
+# Local research preparation, kept outside the public submission
+/DATA_MODEL.md
+/check_data.py

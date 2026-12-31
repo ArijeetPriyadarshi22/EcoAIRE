@@ -1,0 +1,86 @@
+{
+  "discipline": "Invasion biology",
+  "title": "Biotic Resistance Hypothesis",
+  "definition": "An ecosystem with high biodiversity is more resistant against non-native species than an ecosystem with lower biodiversity.",
+  "interpretation": "In rivers and lakes, non-native species may struggle to establish or grow where more native species live. One possible reason is competition. A diverse community may use more of the available food, light or space, leaving less for newcomers.",
+  "navigation": {
+    "overview": "Overview",
+    "papers": "Freshwater studies",
+    "comparison": "Compare studies",
+    "synthesis": "What the studies tell us"
+  },
+  "paperLinks": {
+    "gu": "Tilapia growth",
+    "fernandes": "Grass dominance",
+    "capers": "Spatial scale"
+  },
+  "overviewBreaks": [
+    "design",
+    "setting",
+    "result"
+  ],
+  "paperGroups": {
+    "takeaway": "Key takeaway",
+    "methods": "Methods",
+    "results": "Results",
+    "discussion": "Discussion"
+  },
+  "comparisonGroups": [
+    {
+      "label": "All three studies",
+      "papers": [
+        "gu",
+        "fernandes",
+        "capers"
+      ]
+    },
+    {
+      "label": "Gu and Fernandes",
+      "papers": [
+        "gu",
+        "fernandes"
+      ]
+    },
+    {
+      "label": "Gu and Capers",
+      "papers": [
+        "gu",
+        "capers"
+      ]
+    },
+    {
+      "label": "Fernandes and Capers",
+      "papers": [
+        "fernandes",
+        "capers"
+      ]
+    }
+  ],
+  "comparisonIntro": "Choose two or three studies, then select a topic to compare how they investigated biotic resistance.",
+  "comparisonFields": [
+    {
+      "id": "claim",
+      "label": "Claims"
+    },
+    {
+      "id": "measures",
+      "label": "Measurements"
+    },
+    {
+      "id": "context",
+      "label": "Context"
+    },
+    {
+      "id": "result",
+      "label": "Findings"
+    }
+  ],
+  "tableHint": "Swipe or scroll sideways to compare all three studies.",
+  "overviewTitle": "How did freshwater studies explore biotic resistance?",
+  "purpose": "Three freshwater studies explored this hypothesis through fish growth, invasive grass dominance and aquatic plant diversity. Select a paper title to read the study here. Hover over, focus or tap a page number to see where to look in the original PDF.",
+  "metrics": {
+    "significantNegative": "Significantly negative",
+    "nonSignificant": "Non-significant",
+    "significantPositive": "Significantly positive"
+  }
+}

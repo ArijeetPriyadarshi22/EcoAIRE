@@ -1,0 +1,1532 @@
+{
+  "guAnalysis": {
+    "formulas": [
+      "Catch share (R) = tilapia weight ÷ total catch weight",
+      "Relative growth = (final weight − initial weight) ÷ initial weight"
+    ],
+    "tests": "The team used linear regression to test for trends with species count and one-way ANOVA to compare mean growth across treatments. They used p ≤ 0.05 as the significance threshold.",
+    "page": 6,
+    "rows": [
+      {
+        "id": "gu-f3",
+        "result": 0,
+        "label": "5 sites",
+        "response": "log catch share across the five sites",
+        "locator": "Experiment 1 · five sites, Fig. 3"
+      },
+      {
+        "id": "gu-f4",
+        "result": 0,
+        "label": "16 surveys",
+        "response": "log catch share across the 16 surveys",
+        "locator": "Experiment 1 · 16 surveys, Fig. 4"
+      },
+      {
+        "id": "gu-f5",
+        "result": 1,
+        "label": "16 surveys",
+        "response": "tilapia catch weight across the 16 surveys",
+        "locator": "Experiment 1 · total tilapia weight, Fig. 5"
+      },
+      {
+        "id": "gu-f6",
+        "result": 2,
+        "label": "Growth trend",
+        "response": "relative growth across tanks",
+        "locator": "Experiment 2 · growth regression, Fig. 6"
+      }
+    ],
+    "fit": "R² is the fraction of variation accounted for by a fitted model. The linear trend with species count accounts for {percent}% of the variation in {response}. This alone cannot establish cause.",
+    "test": "F compares variation explained by the trend with residual variation, adjusting for degrees of freedom. Here the test provides evidence of a decline in {response} as species count rises.",
+    "anova": "F compares variation between treatment means with variation within treatments. The numbers in parentheses are degrees of freedom. At least one mean differs, but this test alone cannot identify which ones.",
+    "probability": "If {null} and the model assumptions hold, p is the probability of an F statistic at least this large. Here that probability is {chance}, below the 5% threshold.",
+    "trendNull": "there is no linear trend in {response}",
+    "groupNull": "all five treatments have the same mean growth",
+    "treatments": {
+      "title": "Seven fish combinations across five levels of native diversity",
+      "labels": [
+        "Tilapia alone",
+        "One carp species",
+        "Mud + crucian",
+        "Add grass carp",
+        "Add common carp"
+      ],
+      "note": "All tanks held tilapia. For the single-native-species treatments, the team tested mud, crucian and grass carp separately.",
+      "page": 4,
+      "detail": "Every composition included tilapia. The seven native combinations were none, mud carp alone, crucian carp alone, grass carp alone, mud and crucian carp, those two plus grass carp, and all four including common carp. Each composition had three replicates."
+    }
+  },
+  "fernAnalysis": {
+    "page": 4,
+    "formula": "Relative abundance = cells occupied by one plant type ÷ total occupied cells",
+    "method": "The team used relative abundance to calculate Shannon diversity, which reflects both the number of plant types and how evenly they occur. Paired t-tests compared plant counts and dry mass within streams.",
+    "ratio": "The denominator is the total number of occupied small squares, which can differ from the 25 squares surveyed. The researchers used these proportions to calculate native plant diversity.",
+    "rows": [
+      {
+        "id": "fern-f3a",
+        "result": 0,
+        "label": "Native types",
+        "response": "native plant richness",
+        "direction": "Dominated patches had fewer native plant types.",
+        "locator": "Results · richness test before total biomass"
+      },
+      {
+        "id": "fern-f3b",
+        "result": 2,
+        "label": "Native mass",
+        "response": "native dry mass",
+        "direction": "Dominated patches had less native plant mass.",
+        "locator": "Results · final sentence before Discussion"
+      },
+      {
+        "id": "fern-total",
+        "result": 2,
+        "label": "Total mass",
+        "response": "total dry mass",
+        "direction": "Dominated patches had more plant mass when the grass was included.",
+        "locator": "Results · total biomass, right column"
+      }
+    ],
+    "test": "The paired t statistic measures how far the average within-stream difference lies from zero in standard errors. Eight pairs give seven degrees of freedom. {direction}",
+    "probability": "If the mean paired difference in {response} were zero and the test assumptions held, the probability of a t statistic at least this extreme in either direction would be {chance}. This gives evidence of a difference, but cannot tell us its cause.",
+    "shannon": "A higher Shannon score means more plant types or a more even distribution. With no native plants, relative abundance cannot be calculated. A missing score is different from zero.",
+    "diagram": "Two possible explanations for the same pattern",
+    "locator": "Discussion below Figure 3 explains why comparing nearby patches cannot establish the order of events.",
+    "mass": {
+      "title": "Dry mass in grass-dominated patches",
+      "native": "Native plants only",
+      "total": "All plants including grass",
+      "lower": "Lower",
+      "higher": "Higher",
+      "caption": "Mean total dry mass (g/m²)",
+      "groups": [
+        "Dominated",
+        "Non-dominated"
+      ]
+    }
+  },
+  "readings": {
+    "gu": {
+      "title": "Can native fish slow the growth of Nile tilapia?",
+      "intro": "Nile tilapia were already living in the rivers. Gu and colleagues wanted to know whether a more diverse fish community could limit how well those tilapia did after arrival.",
+      "page": 3,
+      "resistance": "Gu directly tested biotic resistance after tilapia had established.",
+      "resistancePage": 3,
+      "methods": [
+        {
+          "title": "River surveys",
+          "text": "Across 16 surveys at five sites in Guangdong, the team counted fish species and weighed the catch. They analysed both the log of tilapia’s share of catch weight and the weight of tilapia alone.",
+          "page": 3,
+          "source": "Field sampling"
+        },
+        {
+          "title": "Tank experiment",
+          "text": "The team weighed young tilapia at the start and after two weeks. Each fish combination had three replicates. The team averaged relative growth within each tank.",
+          "page": 4,
+          "source": "Tank design"
+        }
+      ],
+      "results": [
+        {
+          "title": "In the rivers",
+          "text": "Tilapia made up a smaller share of the catch where there were more fish species. The pattern held across sites and individual surveys.",
+          "page": 6,
+          "source": "Fig. 3"
+        },
+        {
+          "title": "Checking the catch",
+          "text": "A heavier catch of other fish could reduce that share. But the weight of tilapia alone also fell as species counts rose.",
+          "page": 7,
+          "source": "Fig. 5"
+        },
+        {
+          "title": "In the tanks",
+          "text": "Tilapia gained weight in every treatment. Mean growth differed among treatments and declined as the number of native species increased.",
+          "page": 8,
+          "source": "Fig. 6"
+        }
+      ],
+      "chart": {
+        "id": "gu-f6",
+        "title": "Tilapia growth over two weeks",
+        "text": "Tilapia nearly tripled their weight when raised alone. Bars show the average gain as a percentage of starting weight.",
+        "page": 6,
+        "source": "Growth means"
+      },
+      "discussion": [
+        {
+          "title": "Gu and colleagues linked both findings to biotic resistance.",
+          "text": "They suggested that protecting native fish diversity could help limit tilapia growth and biomass.",
+          "page": 9,
+          "source": "Conclusion"
+        },
+        {
+          "title": "",
+          "text": "The authors suggest that diverse communities may leave fewer resources available. The fish combinations also changed, so the experiment cannot isolate competition or the effect of species count alone.",
+          "page": 8,
+          "source": "Discussion"
+        }
+      ],
+      "takeaway": {
+        "text": "Native fish diversity may slow the growth of tilapia already present. The study did not test whether tilapia could establish in the first place.",
+        "page": 9
+      }
+    },
+    "fernandes": {
+      "title": "Why were there fewer native plants where invasive grass dominated?",
+      "intro": "In Brazilian streams, the invasive grass Urochloa arrecta can dominate a patch of vegetation. Fernandes and colleagues asked what happens to the variety and mass of native plants in those patches.",
+      "page": 2,
+      "resistance": "Fernandes considered biotic resistance as one possible explanation for the observed pattern.",
+      "resistancePage": 6,
+      "methods": [
+        {
+          "title": "Paired patches",
+          "text": "Of 20 Brazilian streams surveyed, eight had two suitable patches close together. The grass dominated one patch in each pair. In the other it was absent or grew alongside other plants.",
+          "page": 2,
+          "source": "Sampling"
+        },
+        {
+          "title": "Plant counts and mass",
+          "text": "They recorded native plant types in 25 cells within one square metre. They dried and weighed the above-water parts from a central 25 × 25 cm square, separating the grass from native plants.",
+          "page": 2,
+          "source": "Measurements"
+        }
+      ],
+      "results": [
+        {
+          "title": "Native plant types",
+          "text": "Across the eight streams the team recorded 20 plant types besides the invasive grass. Seven dominated patches had no native plants. The eighth had two types. Neighbouring patches had three to five each.",
+          "page": 4,
+          "source": "Table 1 and results"
+        },
+        {
+          "title": "Shannon diversity",
+          "text": "Only one dominated patch had native plants, so the other seven had no diversity score. This left too few pairs to test for a difference.",
+          "page": 4,
+          "source": "Results"
+        },
+        {
+          "title": "Plant mass",
+          "text": "Dominated patches had less native plant mass. Including the invasive grass reversed the pattern.",
+          "page": 5,
+          "source": "Fig. 3B"
+        }
+      ],
+      "chart": {
+        "id": "fern-f3a",
+        "title": "Native plant types per patch",
+        "text": "Each box represents one grass-dominated patch. The comparison below shows the range across the eight neighbouring patches.",
+        "page": 5,
+        "source": "Fig. 3a"
+      },
+      "discussion": [
+        {
+          "title": "The authors considered displacement more likely.",
+          "text": "The grass produced so much plant material that they thought it could crowd out native plants. The observations also fit a second explanation.",
+          "page": 6,
+          "source": "Conclusion"
+        },
+        {
+          "title": "",
+          "text": "The authors suggested that streamside vegetation could help by shading the grass and supplying native plants.",
+          "page": 6,
+          "source": "Discussion"
+        }
+      ],
+      "takeaway": {
+        "text": "The predicted differences in native plant counts and biomass were observed. Whether native diversity resisted the grass or the grass displaced native plants remains unresolved.",
+        "page": 6
+      }
+    },
+    "capers": {
+      "title": "Does the pattern change from a small plot to a whole lake?",
+      "intro": "Two plants in the same small plot may compete for space. Two plants recorded in the same lake may never meet. Capers and colleagues asked whether the link between native and invasive species counts changes as the area grows.",
+      "page": 2,
+      "resistance": "Capers examined biotic resistance across spatial scales and tested native plant density separately from species richness.",
+      "resistancePage": 3,
+      "methods": [
+        {
+          "title": "Species counts",
+          "text": "In 103 Connecticut lakes, the team counted native and invasive aquatic plant species in plots two metres across. They used Pearson correlations with a Bonferroni adjustment for multiple tests.",
+          "page": 2,
+          "source": "Field survey"
+        },
+        {
+          "title": "Presence and density",
+          "text": "The survey recorded eight invasive species. For the six commonly recorded in plots, the team modelled each species’ occurrence separately using logistic regression.",
+          "page": 3,
+          "source": "Analysis"
+        }
+      ],
+      "results": [
+        {
+          "title": "Within lakes",
+          "text": "Plots with more native species had fewer invasive species in 16 lakes. In seven lakes both counts rose together. The other 37 showed no clear relationship.",
+          "page": 3,
+          "source": "Lake results"
+        },
+        {
+          "title": "All plots or only invaded plots?",
+          "text": "Many plots had no plants of either kind. Those shared zeros helped produce a positive correlation across all plots. It disappeared when the team kept only plots with invaders.",
+          "page": 4,
+          "source": "Below Fig. 1"
+        },
+        {
+          "title": "Lake and county totals",
+          "text": "Neither lake nor county totals showed a clear association. The positive estimate across just eight counties was too uncertain to establish a reversal.",
+          "page": 5,
+          "source": "Fig. 2"
+        },
+        {
+          "title": "Native presence",
+          "text": "Five of six invaders were more likely to occur where native plants grew. Only Najas minor showed no clear association with native presence.",
+          "page": 6,
+          "source": "Table 1A"
+        },
+        {
+          "title": "Native density",
+          "text": "Among plots with native plants, three invaders became less likely as native density rose. The other three showed no clear decline.",
+          "page": 7,
+          "source": "Fig. 3"
+        }
+      ],
+      "chart": {
+        "id": "cap-local",
+        "title": "Did plots with more native species have fewer invasive species?",
+        "text": "Each lake contributes one correlation. A negative relationship matches the prediction of resistance.",
+        "page": 3,
+        "source": "Results"
+      },
+      "discussion": [
+        {
+          "title": "Native and invasive plants often shared the same plots.",
+          "text": "The authors suggested that similar habitat preferences could explain why native presence alone did not appear to protect a site.",
+          "page": 6,
+          "source": "Discussion"
+        },
+        {
+          "title": "Larger areas did not reveal a clear reversal.",
+          "text": "Neither lake nor county totals showed a reliable shift to a positive relationship. The authors attributed greater county richness mainly to the larger area sampled. Differences in measured habitat conditions did not explain turnover among lakes.",
+          "page": 7,
+          "source": "Scale and habitat"
+        },
+        {
+          "title": "Dense vegetation may limit particular invaders.",
+          "text": "The authors suggested that dense growth could prevent establishment or crowd out invaders. Habitat also matters. Glossostigma favoured clear water and sandy sites where few other plants grew densely.",
+          "page": 6,
+          "source": "Species responses"
+        },
+        {
+          "title": "The survey could not isolate competition.",
+          "text": "The authors also proposed that disturbances such as waves and ice scour might repeatedly open space for colonisation. They did not directly test that explanation.",
+          "page": 8,
+          "source": "Discussion"
+        }
+      ],
+      "takeaway": {
+        "text": "Species counts alone gave no consistent evidence of resistance. Dense native vegetation was associated with lower occurrence for three of six invaders.",
+        "page": 6
+      }
+    }
+  },
+  "capAnalysis": {
+    "scales": [
+      [
+        "Plots within lakes",
+        "Compare plots separately within each lake where invaders appeared in samples."
+      ],
+      [
+        "Whole lakes",
+        "Compare lake totals and mean plot counts across lakes."
+      ],
+      [
+        "Counties",
+        "Compare county totals, average lake counts and species turnover among lakes."
+      ]
+    ],
+    "formula": "β = γ ÷ α",
+    "formulaText": "For each lake, divide the county’s species count (γ) by the lake’s count (α). Average these ratios within each county, separately for native and invasive plants.",
+    "formulaHint": "The authors also checked the difference γ − α. Both measures gave similar conclusions. They reported the ratio, which rises when individual lakes contain a smaller share of the county’s species.",
+    "presence": "Native presence · 5,644 plots with or without natives",
+    "density": "Native density · 2,980 plots with natives, ranked by the most abundant native species",
+    "ranks": [
+      "Rare",
+      "Uncommon",
+      "Common",
+      "Abundant",
+      "Dominant"
+    ],
+    "areaMethod": "A separate linear regression asked whether native richness rose with lake area at different rates in lakes with and without invaders.",
+    "areaResult": "Native richness rose with lake area in both groups. The slopes did not differ significantly.",
+    "areaTest": "F(1, 90) = 1.38 · p > 0.05",
+    "areaHint": "The F-test compares the two slopes. For lakes up to 380 hectares, the study found no clear difference in how native richness changed with area. This does not rule out local impacts.",
+    "correlations": [
+      {
+        "label": "All 5,644 plots",
+        "r": 0.19,
+        "p": "< 0.0001",
+        "page": 3
+      },
+      {
+        "label": "A · 1,654 invaded plots",
+        "id": "cap-f2a"
+      },
+      {
+        "label": "B · Mean plot counts per lake",
+        "r": 0.1,
+        "p": "= 0.46"
+      },
+      {
+        "label": "C · 63 invaded lakes",
+        "id": "cap-f2c"
+      },
+      {
+        "label": "D · 8 county totals",
+        "id": "cap-f2d"
+      },
+      {
+        "label": "E · Mean lake counts per county",
+        "r": -0.44,
+        "p": "= 0.22"
+      },
+      {
+        "label": "F · Turnover within counties",
+        "r": 0.54,
+        "p": "= 0.17"
+      }
+    ],
+    "discrepancy": "Figure 2 values are shown. The Results text gives r = 0.010 and p = 0.45 for B, and r = −0.48 for E. Both versions remain inconclusive.",
+    "rHint": "Pearson’s r ranges from −1 to +1. A negative sign means higher native values tend to accompany lower invasive values. A positive sign means they rise together.",
+    "pHint": "If the true correlation were zero, p is the probability of a correlation at least this extreme under the test assumptions.",
+    "clear": "The positive association in the full sample was strongly influenced by empty plots.",
+    "unclear": "This result does not establish a clear association.",
+    "densityTitle": "Which invaders occurred less often as native density rose?",
+    "densityHint": "The coefficient measures the change in log odds of occurrence for each step up the density scale. A negative estimate indicates a downward trend. The p-value tests whether the slope differs from zero.",
+    "densityNote": "Bars show slopes from −0.5 to +0.5, centred on zero. Left means lower odds as native density rises. The p-values come from the first p column in Table 1B.",
+    "groups": [
+      {
+        "id": "cap-density-supports",
+        "label": "Decline with density"
+      },
+      {
+        "id": "cap-density-neutral",
+        "label": "No clear decline"
+      }
+    ],
+    "samples": [
+      [
+        "103",
+        "lakes surveyed"
+      ],
+      [
+        "60",
+        "with invaders in plots"
+      ],
+      [
+        "+3",
+        "found by wider searches"
+      ],
+      [
+        "63",
+        "invaded lakes in total"
+      ]
+    ],
+    "questions": [
+      "Did species counts show resistance within lakes?",
+      "Did the relationship change at larger scales?",
+      "Did denser native plants limit individual invaders?"
+    ],
+    "speciesNote": "Results under “Invasive species response to native presence, abundance” identify the six common invaders."
+  },
+  "overviewQuestions": {
+    "organisms": "Which organisms did they study?",
+    "claim": "What did the authors expect?",
+    "approach": "How did they examine resistance?",
+    "design": "How was the study done?",
+    "measures": "What did researchers measure?",
+    "setting": "Where did they study it?",
+    "result": "What did they find?",
+    "scope": "What does the evidence support?"
+  },
+  "branches": [
+    {
+      "id": "gu-f6",
+      "organisms": {
+        "text": "Nile tilapia and native fish, including four carp species.",
+        "highlight": "Nile tilapia",
+        "pages": [
+          4
+        ]
+      },
+      "claim": {
+        "text": "More fish species may slow the growth of established Nile tilapia.",
+        "highlight": "slow the growth",
+        "pages": [
+          3
+        ]
+      },
+      "approach": {
+        "text": "Direct test after establishment.",
+        "highlight": "Direct test after establishment",
+        "pages": [
+          3
+        ]
+      },
+      "design": {
+        "text": "River surveys and two-week tank experiments.",
+        "highlight": "two-week tank experiments",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      "measures": {
+        "text": "Fish species count, tilapia catch weight, catch share and growth.",
+        "highlight": "catch weight, catch share and growth",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      "setting": {
+        "text": "Five river sites and outdoor tanks in Guangdong, China.",
+        "highlight": "Five river sites and outdoor tanks",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      "result": {
+        "text": "All three tilapia measures declined as fish species counts rose.",
+        "highlight": "All three tilapia measures declined",
+        "pages": [
+          6,
+          7,
+          8
+        ]
+      },
+      "scope": {
+        "text": "Evidence supports slower growth after establishment. The experiment could not isolate competition as the cause.",
+        "highlight": "slower growth after establishment",
+        "pages": [
+          3,
+          8,
+          9
+        ]
+      }
+    },
+    {
+      "id": "fern-f3a",
+      "organisms": {
+        "text": "The invasive grass Urochloa arrecta and native aquatic plants.",
+        "highlight": "invasive grass Urochloa arrecta",
+        "pages": [
+          1
+        ]
+      },
+      "claim": {
+        "text": "Grass dominance may coincide with lower native richness, diversity and biomass.",
+        "highlight": "lower native richness",
+        "pages": [
+          2
+        ]
+      },
+      "approach": {
+        "text": "Resistance is one possible explanation for the pattern.",
+        "highlight": "one possible explanation",
+        "pages": [
+          6
+        ]
+      },
+      "design": {
+        "text": "Paired patches with and without grass dominance.",
+        "highlight": "Paired patches",
+        "pages": [
+          2
+        ]
+      },
+      "measures": {
+        "text": "Native plant types, Shannon diversity and dry biomass.",
+        "highlight": "Shannon diversity and dry biomass",
+        "pages": [
+          2,
+          4
+        ]
+      },
+      "setting": {
+        "text": "Eight streams in Brazil.",
+        "highlight": "Eight streams",
+        "pages": [
+          2
+        ]
+      },
+      "result": {
+        "text": "Dominated patches had fewer native plant types and less native biomass.",
+        "highlight": "fewer native plant types and less native biomass",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      "scope": {
+        "text": "Cause unclear. Did low diversity favour the grass, or did the grass displace natives?",
+        "highlight": "Cause unclear",
+        "pages": [
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "id": "cap-local",
+      "organisms": {
+        "text": "Aquatic plants (87 native and eight invasive species).",
+        "highlight": "Aquatic plants",
+        "pages": [
+          1
+        ]
+      },
+      "claim": {
+        "text": "Resistance may vary with spatial scale and native plant density.",
+        "highlight": "spatial scale and native plant density",
+        "pages": [
+          2,
+          3
+        ]
+      },
+      "approach": {
+        "text": "Compares species counts and individual invaders’ occurrence.",
+        "highlight": "individual invaders’ occurrence",
+        "pages": [
+          2,
+          3
+        ]
+      },
+      "design": {
+        "text": "Survey of plots, lakes and counties.",
+        "highlight": "plots, lakes and counties",
+        "pages": [
+          2,
+          3
+        ]
+      },
+      "measures": {
+        "text": "Species counts, native plant density and invader presence.",
+        "highlight": "native plant density and invader presence",
+        "pages": [
+          3
+        ]
+      },
+      "setting": {
+        "text": "103 lakes in Connecticut, USA.",
+        "highlight": "103 lakes",
+        "pages": [
+          1
+        ]
+      },
+      "result": {
+        "text": "Species counts showed mixed patterns. Three of six invaders were less common in denser vegetation.",
+        "highlight": "Three of six invaders",
+        "pages": [
+          3,
+          5,
+          7
+        ]
+      },
+      "scope": {
+        "text": "No consistent support from counts. The density link does not establish cause.",
+        "highlight": "No consistent support from counts",
+        "pages": [
+          5,
+          6,
+          7
+        ]
+      }
+    }
+  ],
+  "comparisonRows": {
+    "claim": [
+      {
+        "label": "Research question",
+        "cells": {
+          "gu": {
+            "title": "After establishment",
+            "text": "Can a diverse fish community limit tilapia that already live in a river?",
+            "pages": [
+              3
+            ]
+          },
+          "fernandes": {
+            "title": "Grass dominance",
+            "text": "How do native plant communities differ where invasive grass dominates a stream?",
+            "pages": [
+              2
+            ]
+          },
+          "capers": {
+            "title": "Spatial scale",
+            "text": "Does the relationship between native and invasive plant richness change from plots to lakes to counties?",
+            "pages": [
+              2
+            ]
+          }
+        }
+      },
+      {
+        "label": "Expected pattern",
+        "cells": {
+          "gu": {
+            "title": "Rivers",
+            "text": "Where more fish species coexist, tilapia should account for a smaller share of the catch.",
+            "pages": [
+              3,
+              4
+            ]
+          },
+          "fernandes": {
+            "title": "Native plants",
+            "text": "Dominated patches should have fewer native plant types, lower diversity and less native biomass.",
+            "pages": [
+              2
+            ]
+          },
+          "capers": {
+            "title": "Species counts",
+            "text": "If richness confers resistance, plots with more native species should contain fewer invasive species.",
+            "pages": [
+              2
+            ]
+          }
+        }
+      },
+      {
+        "label": "Further questions",
+        "cells": {
+          "gu": {
+            "title": "Tanks",
+            "text": "Do young tilapia gain less weight as the number of native fish species rises?",
+            "pages": [
+              3,
+              4
+            ]
+          },
+          "fernandes": {
+            "title": "Plant mass",
+            "text": "Does the comparison change when the invasive grass is included in total biomass?",
+            "pages": [
+              4
+            ]
+          },
+          "capers": {
+            "title": "Individual invaders",
+            "text": "Does each invader occur less often where natives are present or where native plants grow densely?",
+            "pages": [
+              2,
+              3
+            ]
+          }
+        }
+      },
+      {
+        "label": "How the study tests resistance",
+        "cells": {
+          "gu": {
+            "title": "Direct test",
+            "text": "The team changed fish communities to test growth after arrival. Establishment was outside the test.",
+            "pages": [
+              3,
+              4,
+              9
+            ]
+          },
+          "fernandes": {
+            "title": "Alternative explanations",
+            "text": "Low native diversity could favour invasion. The grass could also displace native plants.",
+            "pages": [
+              5,
+              6
+            ]
+          },
+          "capers": {
+            "title": "Two possible signals",
+            "text": "Resistance could appear as fewer invasive species or lower occurrence of particular invaders.",
+            "pages": [
+              2,
+              3
+            ]
+          }
+        }
+      }
+    ],
+    "measures": [
+      {
+        "label": "Sampling units",
+        "cells": {
+          "gu": {
+            "title": "Rivers",
+            "text": "16 surveys at five sites. Each catch supplied a fish species count and weights.",
+            "pages": [
+              3,
+              4
+            ]
+          },
+          "fernandes": {
+            "title": "Streams",
+            "text": "One pair of nearby patches per stream. Eight of 20 streams had suitable pairs.",
+            "pages": [
+              2
+            ]
+          },
+          "capers": {
+            "title": "Field survey",
+            "text": "5,644 plots, each two metres across, in 103 lakes. Invaders appeared in sampled plots in 60 lakes.",
+            "pages": [
+              2,
+              3
+            ]
+          }
+        }
+      },
+      {
+        "label": "First comparison",
+        "cells": {
+          "gu": {
+            "title": "Observed catches",
+            "text": "Compare fish species count with log catch share and with tilapia weight alone.",
+            "pages": [
+              4
+            ]
+          },
+          "fernandes": {
+            "title": "Native richness",
+            "text": "Count distinct native plant types in 25 cells within each 1 m² patch.",
+            "pages": [
+              2,
+              4
+            ]
+          },
+          "capers": {
+            "title": "Species richness",
+            "text": "Compare native and invasive counts within lakes, then across plots, lakes and counties.",
+            "pages": [
+              2,
+              3
+            ]
+          }
+        }
+      },
+      {
+        "label": "Calculation",
+        "cells": {
+          "gu": {
+            "title": "Catch share",
+            "text": "Catch share (R) = tilapia weight ÷ total catch weight",
+            "pages": [
+              4
+            ]
+          },
+          "fernandes": {
+            "title": "Shannon diversity",
+            "text": "Relative abundance = cells occupied by one plant type ÷ total occupied cells. These proportions enter the diversity index.",
+            "pages": [
+              4
+            ]
+          },
+          "capers": {
+            "title": "Turnover (β)",
+            "text": "β = county richness ÷ lake richness. Average the ratios within each county for natives and invaders separately.",
+            "pages": [
+              3
+            ]
+          }
+        }
+      },
+      {
+        "label": "Additional measurements",
+        "cells": {
+          "gu": {
+            "title": "Tank experiment",
+            "text": "Seven combinations with 0–4 native carp species. Three tanks per combination. Weigh tilapia twice, two weeks apart.",
+            "pages": [
+              4
+            ]
+          },
+          "fernandes": {
+            "title": "Biomass",
+            "text": "Dry and weigh above-water plants from a central 25 × 25 cm square. Separate grass from natives.",
+            "pages": [
+              2
+            ]
+          },
+          "capers": {
+            "title": "Presence and density",
+            "text": "Compare presence across all plots. In 2,980 plots with natives, rank the most abundant native from 1 (rare) to 5 (dominant).",
+            "pages": [
+              2,
+              3,
+              6
+            ]
+          }
+        }
+      },
+      {
+        "label": "Derived measures",
+        "cells": {
+          "gu": {
+            "title": "Mean growth per tank",
+            "text": "Relative growth = (final weight − initial weight) ÷ initial weight. Average the fish ratios within each tank.",
+            "pages": [
+              4
+            ]
+          },
+          "fernandes": {
+            "title": "Dry mass per m²",
+            "text": "Compare native mass alone with total mass including the grass, in g/m².",
+            "pages": [
+              4,
+              5
+            ]
+          },
+          "capers": {
+            "title": "Spatial comparisons",
+            "text": "Use plot means and lake totals, then lake means and county totals. Check how native richness varies with lake area.",
+            "pages": [
+              3,
+              5
+            ]
+          }
+        }
+      },
+      {
+        "label": "Statistical tests",
+        "cells": {
+          "gu": {
+            "title": "Linear regression",
+            "text": "Test catch and growth trends against species count. One-way ANOVA compares growth means across treatments.",
+            "pages": [
+              5,
+              6
+            ]
+          },
+          "fernandes": {
+            "title": "Paired t-tests",
+            "text": "Compare native richness, native mass and total mass within stream pairs. Shannon diversity required two valid scores per pair.",
+            "pages": [
+              4
+            ]
+          },
+          "capers": {
+            "title": "Pearson correlations",
+            "text": "Apply a Bonferroni correction for multiple tests. Use linear regression for lake area and logistic regression for each of six invaders.",
+            "pages": [
+              3,
+              5,
+              6
+            ]
+          }
+        }
+      }
+    ],
+    "context": [
+      {
+        "label": "Location",
+        "cells": {
+          "gu": {
+            "title": "",
+            "text": "Five river sites and outdoor tanks in Guangdong, China.",
+            "pages": [
+              3,
+              4
+            ]
+          },
+          "fernandes": {
+            "title": "",
+            "text": "Eight streams in Brazil.",
+            "pages": [
+              2
+            ]
+          },
+          "capers": {
+            "title": "",
+            "text": "103 lakes in Connecticut, USA.",
+            "pages": [
+              1
+            ]
+          }
+        }
+      },
+      {
+        "label": "Organisms",
+        "cells": {
+          "gu": {
+            "title": "Fish",
+            "text": "Nile tilapia (Oreochromis niloticus) with mud, crucian, grass and common carp in tanks.",
+            "pages": [
+              4
+            ]
+          },
+          "fernandes": {
+            "title": "Stream plants",
+            "text": "Invasive Urochloa arrecta and native aquatic plants.",
+            "pages": [
+              1,
+              2
+            ]
+          },
+          "capers": {
+            "title": "Lake plants",
+            "text": "Submerged and floating-leaved plants, including 87 native and eight invasive species.",
+            "pages": [
+              1
+            ]
+          }
+        }
+      },
+      {
+        "label": "Study design",
+        "cells": {
+          "gu": {
+            "title": "Survey and experiment",
+            "text": "Natural river catches alongside controlled outdoor tanks.",
+            "pages": [
+              3,
+              4
+            ]
+          },
+          "fernandes": {
+            "title": "Paired observations",
+            "text": "Grass dominated one patch. Nearby it was absent or grew alongside other plants.",
+            "pages": [
+              2
+            ]
+          },
+          "capers": {
+            "title": "Nested survey",
+            "text": "Plots within lakes and lakes within eight counties. Wider searches also detected invaders outside sampled plots.",
+            "pages": [
+              2,
+              3,
+              5
+            ]
+          }
+        }
+      }
+    ],
+    "result": [
+      {
+        "label": "Key pattern",
+        "cells": {
+          "gu": {
+            "title": "Two-week growth",
+            "text": "Mean weight gained as a percentage of starting weight.",
+            "pages": [
+              6,
+              8
+            ]
+          },
+          "fernandes": {
+            "title": "Native plant types",
+            "text": "Each box shows one dominated patch. The range covers neighbouring patches.",
+            "pages": [
+              4,
+              5
+            ]
+          },
+          "capers": {
+            "title": "Within 60 lakes",
+            "text": "A negative correlation means plots with more native species had fewer invasive species.",
+            "pages": [
+              3
+            ]
+          }
+        },
+        "chart": true
+      },
+      {
+        "label": "Field observations",
+        "cells": {
+          "gu": {
+            "title": "Catch share fell",
+            "text": "The log share declined with fish species count across sites and individual surveys.",
+            "pages": [
+              6,
+              7
+            ],
+            "ids": [
+              "gu-f3",
+              "gu-f4"
+            ]
+          },
+          "fernandes": {
+            "title": "Fewer native types",
+            "text": "Seven dominated patches had none. The eighth had two. Neighbouring patches had three to five.",
+            "pages": [
+              4,
+              5
+            ],
+            "ids": [
+              "fern-f3a"
+            ]
+          },
+          "capers": {
+            "title": "All plots vs invaded plots",
+            "text": "Across all plots, r = 0.19 (p < 0.0001). Shared absences contributed to this pattern. It disappeared in invaded plots.",
+            "pages": [
+              3,
+              4,
+              5
+            ],
+            "ids": [
+              "cap-f2a"
+            ]
+          }
+        }
+      },
+      {
+        "label": "Alternative measures",
+        "cells": {
+          "gu": {
+            "title": "Weight alone",
+            "text": "Tilapia catch weight also declined. A heavier catch of other fish cannot fully explain the smaller share.",
+            "pages": [
+              6,
+              7
+            ],
+            "ids": [
+              "gu-f5"
+            ]
+          },
+          "fernandes": {
+            "title": "Shannon diversity",
+            "text": "Seven dominated patches had no native plants. Only one valid pair remained, too few for a test.",
+            "pages": [
+              4
+            ]
+          },
+          "capers": {
+            "title": "Lakes and counties",
+            "text": "Neither total showed a clear association. Mean counts and turnover were also inconclusive.",
+            "pages": [
+              5
+            ],
+            "ids": [
+              "cap-f2c",
+              "cap-f2d"
+            ]
+          }
+        }
+      },
+      {
+        "label": "Additional tests",
+        "cells": {
+          "gu": {
+            "title": "Tank growth",
+            "text": "Tilapia gained weight in every treatment. Growth declined as native species count rose.",
+            "pages": [
+              6,
+              8
+            ],
+            "ids": [
+              "gu-f6"
+            ]
+          },
+          "fernandes": {
+            "title": "Native biomass",
+            "text": "Grass-dominated patches had less native dry mass than their neighbours.",
+            "pages": [
+              4,
+              5
+            ],
+            "ids": [
+              "fern-f3b"
+            ]
+          },
+          "capers": {
+            "title": "Native presence",
+            "text": "Five of six invaders occurred more often where natives grew. Najas minor showed no clear link.",
+            "pages": [
+              6
+            ]
+          }
+        }
+      },
+      {
+        "label": "What changed the comparison?",
+        "cells": {
+          "gu": {
+            "title": "Fish composition",
+            "text": "Growth differed across treatments. Both the number and identity of native fish varied.",
+            "pages": [
+              4,
+              6,
+              9
+            ]
+          },
+          "fernandes": {
+            "title": "Including the grass",
+            "text": "Total biomass reversed direction. Dominated patches averaged 449 g/m² versus 113 g/m² nearby.",
+            "pages": [
+              4
+            ],
+            "ids": [
+              "fern-total"
+            ]
+          },
+          "capers": {
+            "title": "Native density",
+            "text": "Occurrence declined for Glossostigma cleistanthum, Myriophyllum heterophyllum and Najas minor. The other three showed no clear decline.",
+            "pages": [
+              6,
+              7
+            ]
+          }
+        }
+      },
+      {
+        "label": "Limits of the evidence",
+        "cells": {
+          "gu": {
+            "title": "Mechanism",
+            "text": "Slower growth supports resistance after arrival. The experiment could not isolate competition.",
+            "pages": [
+              9
+            ]
+          },
+          "fernandes": {
+            "title": "Causal direction",
+            "text": "The paired observations cannot show whether native plant loss preceded or followed grass dominance.",
+            "pages": [
+              5,
+              6
+            ]
+          },
+          "capers": {
+            "title": "Area and habitat",
+            "text": "Native richness rose with lake area at similar rates with and without invaders (p > 0.05). Habitat preferences may help explain co-occurrence.",
+            "pages": [
+              5,
+              6,
+              8
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "synthesis": {
+    "root": "What does biotic resistance predict?",
+    "groups": [
+      {
+        "name": "More native species",
+        "predictions": [
+          {
+            "measure": "Tilapia weight gain over two weeks",
+            "title": "Slower growth",
+            "text": "Tilapia grew more slowly in tanks with more native fish species.",
+            "refs": [
+              {
+                "id": "gu-f6",
+                "label": "Fig. 6"
+              }
+            ]
+          },
+          {
+            "measure": "Paired patches · indirect evidence",
+            "title": "Less grass dominance",
+            "text": "Dominated patches had fewer native plant types. Either change could have come first.",
+            "refs": [
+              {
+                "id": "fern-f3a",
+                "label": "Fig. 3A"
+              },
+              {
+                "id": "fern-f3a",
+                "label": "Discussion",
+                "page": 6
+              }
+            ]
+          },
+          {
+            "measure": "Native and invasive species counts",
+            "title": "Fewer invasive species",
+            "text": "Plots with more native species had fewer invaders in 16 of 60 lakes. The other lakes showed mixed results.",
+            "refs": [
+              {
+                "id": "cap-local",
+                "label": "Results"
+              },
+              {
+                "id": "cap-f2c",
+                "label": "Fig. 2"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Denser native vegetation",
+        "predictions": [
+          {
+            "measure": "Presence of six individual species",
+            "title": "Lower occurrence",
+            "text": "Three invaders were less common in denser vegetation. The other three showed no clear decline.",
+            "refs": [
+              {
+                "id": "cap-density-supports",
+                "label": "Table 1B",
+                "page": 6
+              },
+              {
+                "id": "cap-density-neutral",
+                "label": "Fig. 3"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "heading": "What each measurement reveals",
+    "distinctions": [
+      {
+        "title": "Does slower growth mean fewer invaders?",
+        "text": "Gu measured weight gain relative to each fish’s starting weight. Even with four native species, tilapia gained 38% on average. Growth slowed, but the fish were still there.",
+        "meaning": "A species count like the one Capers used would still record tilapia as one species in either tank. Gu tested growth after arrival. The experiment could not show whether diversity prevented establishment or separate species identity from species number.",
+        "caption": "Gu · Mean gain relative to starting weight",
+        "rows": [
+          {
+            "label": "Tilapia alone",
+            "value": "+198%"
+          },
+          {
+            "label": "With four native species",
+            "value": "+38%"
+          }
+        ],
+        "refs": [
+          {
+            "id": "gu-f6",
+            "label": "Tank design",
+            "page": 4
+          },
+          {
+            "id": "gu-f6",
+            "label": "Growth means",
+            "page": 6
+          },
+          {
+            "id": "gu-f6",
+            "label": "Fig. 6"
+          },
+          {
+            "id": "cap-f2a",
+            "label": "Capers · Species counts"
+          }
+        ],
+        "example": false,
+        "category": "Ecological meaning"
+      },
+      {
+        "title": "Does a smaller share mean less tilapia?",
+        "text": "Imagine catching the same weight of tilapia but twice as much of everything else. Tilapia now make up a smaller share even though their weight has stayed the same.",
+        "meaning": "Gu checked both measures. At higher fish species counts, tilapia weight also fell. A larger catch of other fish alone could not explain the pattern. Unlike the tanks, the river surveys could not isolate what caused it.",
+        "caption": "Gu · River surveys",
+        "rows": [
+          {
+            "label": "Catch share",
+            "value": "Tilapia weight ÷ total catch weight"
+          },
+          {
+            "label": "Absolute catch",
+            "value": "Weight of tilapia alone"
+          }
+        ],
+        "refs": [
+          {
+            "id": "gu-f4",
+            "label": "Catch share · Fig. 4"
+          },
+          {
+            "id": "gu-f5",
+            "label": "Catch weight · Fig. 5"
+          }
+        ],
+        "example": false,
+        "category": "Measurement"
+      },
+      {
+        "title": "Can two patches have the same richness but different diversity?",
+        "text": "Imagine ten cells, each occupied by one of two plant types. Both patches have a richness of two. In the first, the types share the space equally. In the second, one type occupies almost every cell. Shannon diversity is higher in the first because it captures that balance.",
+        "meaning": "Fernandes found no native plants in seven of eight dominated patches. Richness was zero, but there were no proportions from which to calculate Shannon diversity. Only one pair had two scores. The team could test for a difference in richness, but had too few pairs to test Shannon diversity.",
+        "caption": "Illustration · Two plant types in ten cells",
+        "rows": [
+          {
+            "label": "Equal occupancy",
+            "value": "5 and 5"
+          },
+          {
+            "label": "Unequal occupancy",
+            "value": "9 and 1"
+          }
+        ],
+        "refs": [
+          {
+            "id": "fern-shannon",
+            "label": "Fernandes · Methods and results",
+            "page": 4
+          },
+          {
+            "id": "fern-f3a",
+            "label": "Richness · Fig. 3A"
+          }
+        ],
+        "example": true,
+        "cells": [
+          5,
+          9
+        ],
+        "legend": "Each colour represents one plant type. Counts are illustrative.",
+        "category": "Measuring biodiversity"
+      },
+      {
+        "title": "How can a patch have less native vegetation but more plant mass?",
+        "text": "Fernandes compared nearby patches in the same stream. Counting only native plants, the grass-dominated patch had less dry mass on average. Including the grass reversed the result. One species can supply much of the mass while adding just one to a species count.",
+        "meaning": "The two measures answer different questions. One describes the native community and the other includes the invader. Neither reveals whether low native diversity allowed the grass to dominate or the grass displaced native plants.",
+        "caption": "Fernandes · Grass-dominated vs nearby patches",
+        "rows": [
+          {
+            "label": "Native dry mass",
+            "value": "Lower"
+          },
+          {
+            "label": "Total dry mass",
+            "value": "Higher"
+          },
+          {
+            "label": "Mean total mass",
+            "value": "449 vs 113 g/m²"
+          }
+        ],
+        "refs": [
+          {
+            "id": "fern-f3b",
+            "label": "Native mass · Fig. 3B"
+          },
+          {
+            "id": "fern-total",
+            "label": "Total mass"
+          },
+          {
+            "id": "fern-f3a",
+            "label": "Discussion",
+            "page": 6
+          }
+        ],
+        "example": false,
+        "category": "Defining the outcome"
+      },
+      {
+        "title": "What disappears when we zoom out?",
+        "text": "Capers first compared plots within each lake. A native plant and an invader might grow at opposite ends of a lake. A plot survey can detect that separation. A lake inventory records both as present. County totals combine even more habitats.",
+        "meaning": "The predicted negative pattern appeared in 16 of 60 lakes. Neither lake nor county totals showed a clear association. The county estimate was positive, but with only eight counties the evidence was too uncertain to claim a reversal.",
+        "caption": "Capers · Native and invasive species counts",
+        "rows": [
+          {
+            "label": "Plots within 60 lakes",
+            "value": "16 negative, 37 unclear, 7 positive"
+          },
+          {
+            "label": "63 invaded lakes",
+            "value": "No clear association"
+          },
+          {
+            "label": "8 counties",
+            "value": "No clear association"
+          }
+        ],
+        "refs": [
+          {
+            "id": "cap-local",
+            "label": "Within lakes"
+          },
+          {
+            "id": "cap-f2c",
+            "label": "Lakes · Fig. 2C"
+          },
+          {
+            "id": "cap-f2d",
+            "label": "Counties · Fig. 2D"
+          }
+        ],
+        "example": false,
+        "category": "Spatial scale"
+      },
+      {
+        "title": "What changes when only invaded plots count?",
+        "text": "Some plots contained neither native nor invasive plants. Including many of these shared zeros can make the two counts rise together. Capers found a positive correlation across all plots. It disappeared when the team kept only plots containing invaders.",
+        "meaning": "The plots stayed the same size. Restricting the sample changed the question to whether native richness predicts how many invasive species occur once at least one is present. That analysis cannot explain why other plots had no invaders.",
+        "caption": "Capers · Same plot size, different inclusion rule",
+        "rows": [
+          {
+            "label": "All 5,644 plots",
+            "value": "Positive association"
+          },
+          {
+            "label": "1,654 invaded plots",
+            "value": "No clear association"
+          }
+        ],
+        "refs": [
+          {
+            "id": "cap-local",
+            "label": "All plots",
+            "page": 3
+          },
+          {
+            "id": "cap-local",
+            "label": "Shared zeros",
+            "page": 4
+          },
+          {
+            "id": "cap-f2a",
+            "label": "Invaded plots · Fig. 2A"
+          }
+        ],
+        "example": false,
+        "category": "Sampling and inference"
+      },
+      {
+        "title": "Why can density matter when species counts do not?",
+        "text": "A single native species can form a dense bed. Several species can grow sparsely. Capers counted species, then separately ranked the most abundant native plant and asked whether each of six invaders occurred.",
+        "meaning": "Both native and invasive plants may favour the same habitat. Yet among plots with natives, three invaders were less common in denser vegetation. A species-specific association can be hidden in a total count. The survey could not establish competition as the cause.",
+        "caption": "Capers · Six invaders considered separately",
+        "rows": [
+          {
+            "label": "Where natives grew",
+            "value": "5 of 6 more common"
+          },
+          {
+            "label": "As native density rose",
+            "value": "3 of 6 less common"
+          }
+        ],
+        "refs": [
+          {
+            "id": "cap-density-supports",
+            "label": "Presence and density · Table 1",
+            "page": 6
+          },
+          {
+            "id": "cap-density-neutral",
+            "label": "Species responses · Fig. 3"
+          }
+        ],
+        "example": false,
+        "category": "Ecological meaning"
+      }
+    ],
+    "closing": "What counts as evidence of resistance?",
+    "takeaway": "Gu found slower tilapia growth in tanks with more native fish species. Fernandes found fewer native plant types where the grass dominated, but could not establish which change came first. Capers found no consistent link between native and invasive species counts, yet three of six invaders were less common in denser native vegetation.",
+    "intro": "Can a community slow an invader’s growth and still contain just as many invasive species? Each branch shows a prediction about biotic resistance. The findings beneath it show how closely the observations matched that prediction.",
+    "conclusion": "Slower growth can leave the number of invasive species unchanged. To judge resistance, we need to specify which native community trait might limit which invasion outcome, and at what spatial scale. Whether greater diversity prevents establishment remains open."
+  }
+}

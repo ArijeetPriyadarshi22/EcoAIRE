@@ -1,0 +1,20 @@
+/* Shared scales and labels for the three study charts. */
+.reading {
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: .35rem .7rem;
+}
+.reading { padding: .65rem 0; border-bottom: 1px solid var(--line); margin-bottom: .65rem }
+.note { font-size: .88rem; color: var(--muted); margin-top: .85rem }
+.bars { display: grid; grid-template-columns: auto 1fr auto; gap: .8rem; align-items: center; margin: 1rem 0 }
+.bars > div { display: contents }
+.track { background: var(--wash); height: 1.2rem }
+.track i,.significantNegative { background: var(--teal); display: block; height: 100% }
+.patches { display: grid; grid-template-columns: repeat(8,1fr); gap: .2rem; margin: .8rem 0 }
+.patches b { text-align: center; padding: .9rem 0; background: var(--wash) }
+.stack { display: flex; height: 2rem; margin: 1rem 0 }
+.nonSignificant { background: #a7bbb6 }
+.significantPositive { background: #a45920 }
+.key { display: inline-block; width: .8rem; height: .8rem; margin-right: .55rem }
+@media(max-width:780px) {
+  .bars { gap: .5rem; font-size: .88rem }
+}
